@@ -1,0 +1,126 @@
+<svg width="800" height="800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions for gradients and filters -->
+  <defs>
+    <!-- Glowing cyan gradient -->
+    <linearGradient id="brain-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ffff" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#00ccff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0099ff" stop-opacity="0.8" />
+    </linearGradient>
+    
+    <!-- Purple accent gradient -->
+    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#cc00ff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#9900ff" stop-opacity="0.8" />
+    </linearGradient>
+    
+    <!-- Glow effect -->
+    <filter id="brain-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    
+    <!-- Pulse animation -->
+    <animate xlink:href="#brain-center" attributeName="r" from="80" to="90" dur="2s" repeatCount="indefinite" />
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="400" cy="400" r="300" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.2" />
+  
+  <!-- Brain network structure -->
+  <g filter="url(#brain-glow)">
+    <!-- Central brain node -->
+    <circle id="brain-center" cx="400" cy="400" r="80" fill="none" stroke="url(#brain-gradient)" stroke-width="2" />
+    
+    <!-- Inner connection ring -->
+    <circle cx="400" cy="400" r="150" fill="none" stroke="url(#brain-gradient)" stroke-width="1" stroke-dasharray="10,5" />
+    
+    <!-- Outer connection ring -->
+    <circle cx="400" cy="400" r="220" fill="none" stroke="url(#brain-gradient)" stroke-width="1" stroke-dasharray="15,10" />
+    
+    <!-- Neural nodes - inner ring -->
+    <circle cx="400" cy="250" r="15" fill="url(#brain-gradient)" opacity="0.7" />
+    <circle cx="550" cy="400" r="15" fill="url(#brain-gradient)" opacity="0.7" />
+    <circle cx="400" cy="550" r="15" fill="url(#brain-gradient)" opacity="0.7" />
+    <circle cx="250" cy="400" r="15" fill="url(#brain-gradient)" opacity="0.7" />
+    
+    <circle cx="325" cy="275" r="12" fill="url(#brain-gradient)" opacity="0.6" />
+    <circle cx="525" cy="275" r="12" fill="url(#brain-gradient)" opacity="0.6" />
+    <circle cx="525" cy="525" r="12" fill="url(#brain-gradient)" opacity="0.6" />
+    <circle cx="275" cy="525" r="12" fill="url(#brain-gradient)" opacity="0.6" />
+    
+    <!-- Neural nodes - outer ring -->
+    <circle cx="400" cy="180" r="10" fill="url(#accent-gradient)" opacity="0.7" />
+    <circle cx="620" cy="400" r="10" fill="url(#accent-gradient)" opacity="0.7" />
+    <circle cx="400" cy="620" r="10" fill="url(#accent-gradient)" opacity="0.7" />
+    <circle cx="180" cy="400" r="10" fill="url(#accent-gradient)" opacity="0.7" />
+    
+    <circle cx="290" cy="200" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="510" cy="200" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="600" cy="290" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="600" cy="510" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="510" cy="600" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="290" cy="600" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="200" cy="510" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    <circle cx="200" cy="290" r="8" fill="url(#accent-gradient)" opacity="0.6" />
+    
+    <!-- Connection lines - inner ring to center -->
+    <line x1="400" y1="250" x2="400" y2="320" stroke="url(#brain-gradient)" stroke-width="2" opacity="0.6" />
+    <line x1="550" y1="400" x2="480" y2="400" stroke="url(#brain-gradient)" stroke-width="2" opacity="0.6" />
+    <line x1="400" y1="550" x2="400" y2="480" stroke="url(#brain-gradient)" stroke-width="2" opacity="0.6" />
+    <line x1="250" y1="400" x2="320" y2="400" stroke="url(#brain-gradient)" stroke-width="2" opacity="0.6" />
+    
+    <line x1="325" y1="275" x2="360" y2="360" stroke="url(#brain-gradient)" stroke-width="1.5" opacity="0.5" />
+    <line x1="525" y1="275" x2="440" y2="360" stroke="url(#brain-gradient)" stroke-width="1.5" opacity="0.5" />
+    <line x1="525" y1="525" x2="440" y2="440" stroke="url(#brain-gradient)" stroke-width="1.5" opacity="0.5" />
+    <line x1="275" y1="525" x2="360" y2="440" stroke="url(#brain-gradient)" stroke-width="1.5" opacity="0.5" />
+    
+    <!-- Connection lines - outer to inner ring -->
+    <line x1="400" y1="180" x2="400" y2="235" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.4" stroke-dasharray="3,3" />
+    <line x1="620" y1="400" x2="565" y2="400" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.4" stroke-dasharray="3,3" />
+    <line x1="400" y1="620" x2="400" y2="565" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.4" stroke-dasharray="3,3" />
+    <line x1="180" y1="400" x2="235" y2="400" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.4" stroke-dasharray="3,3" />
+    
+    <line x1="290" y1="200" x2="315" y2="265" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="510" y1="200" x2="485" y2="265" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="600" y1="290" x2="535" y2="315" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="600" y1="510" x2="535" y2="485" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="510" y1="600" x2="485" y2="535" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="290" y1="600" x2="315" y2="535" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="200" y1="510" x2="265" y2="485" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    <line x1="200" y1="290" x2="265" y2="315" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.3" stroke-dasharray="3,3" />
+    
+    <!-- Interconnections between nodes -->
+    <path d="M325,275 Q400,300 525,275" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.3" />
+    <path d="M525,275 Q500,400 525,525" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.3" />
+    <path d="M525,525 Q400,500 275,525" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.3" />
+    <path d="M275,525 Q300,400 325,275" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.3" />
+  </g>
+  
+  <!-- Binary data streams -->
+  <g opacity="0.3">
+    <text x="350" y="380" font-family="monospace" font-size="8" fill="#00ffff">10110101</text>
+    <text x="350" y="390" font-family="monospace" font-size="8" fill="#00ffff">01001101</text>
+    <text x="350" y="400" font-family="monospace" font-size="8" fill="#00ffff">11010010</text>
+    <text x="350" y="410" font-family="monospace" font-size="8" fill="#00ffff">00101101</text>
+    <text x="350" y="420" font-family="monospace" font-size="8" fill="#00ffff">10110010</text>
+    
+    <text x="420" y="380" font-family="monospace" font-size="8" fill="#f0f">01101001</text>
+    <text x="420" y="390" font-family="monospace" font-size="8" fill="#f0f">10010110</text>
+    <text x="420" y="400" font-family="monospace" font-size="8" fill="#f0f">00101101</text>
+    <text x="420" y="410" font-family="monospace" font-size="8" fill="#f0f">11010010</text>
+    <text x="420" y="420" font-family="monospace" font-size="8" fill="#f0f">01101001</text>
+  </g>
+  
+  <!-- Animated pulse rings -->
+  <circle cx="400" cy="400" r="100" fill="none" stroke="url(#brain-gradient)" stroke-width="1" opacity="0.2">
+    <animate attributeName="r" from="100" to="300" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" from="0.2" to="0" dur="4s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="400" cy="400" r="100" fill="none" stroke="url(#accent-gradient)" stroke-width="1" opacity="0.2">
+    <animate attributeName="r" from="100" to="300" dur="4s" begin="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" from="0.2" to="0" dur="4s" begin="2s" repeatCount="indefinite" />
+  </circle>
+</svg>

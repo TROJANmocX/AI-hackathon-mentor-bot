@@ -1,0 +1,325 @@
+2025-08-20 18:30:24,214 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:01,142 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:01,142 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:01,142 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:01,142 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:11,907 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:11,907 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:11,907 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:12,511 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:12,511 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:12,511 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:12,511 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,083 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,083 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,083 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,083 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,083 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,163 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:14,718 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,511 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: explain database schema design in simple terms for...
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,512 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:16,609 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:32:35,678 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:08,457 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,012 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,013 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: HackMate, explain database schema design in simple...
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,014 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:33:09,123 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:43:40,695 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:44:51,147 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:10,807 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:47:18,488 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:32,628 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:43,481 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:43,481 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:43,481 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:48:43,481 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,498 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,498 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,498 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,498 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,499 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,499 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,499 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,499 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,500 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,500 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,500 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,500 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,501 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,501 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,501 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:28,501 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:40,152 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:40,152 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:40,152 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:40,152 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:50:40,152 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,395 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,395 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,395 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,395 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,395 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,396 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,396 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,396 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,396 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,396 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,398 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,399 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,399 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,399 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,399 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:37,399 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 18:51:48,180 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:03:28,516 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:04:29,522 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:06,125 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:06,125 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:06,126 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:06,126 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:14,359 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:14,359 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:14,359 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:14,901 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 19:09:14,901 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 19:09:14,901 - ai_mentor_hub.api - INFO - API request initiated - Using Gemini API for mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Initializing Gemini API call with mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Using system prompt for mode: Hackathon Mentor
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini API configuration: {'temperature': 0.7, 'top_p': 1, 'top_k': 1, 'max_output_tokens': 1000}
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Gemini model initialized: gemini-pro
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: Generate a compelling startup pitch for a tech inn...
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: Generate a compelling startup pitch for a tech inn...
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - INFO - Sending prompt to Gemini API: Generate a compelling startup pitch for a tech inn...
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 19:09:16,606 - ai_mentor_hub.api - ERROR - Gemini API Error: type object 'datetime.datetime' has no attribute 'datetime'
+2025-08-20 19:09:16,736 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:16,736 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:16,736 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:09:16,736 - ai_mentor_hub.api - INFO - API logging initialized
+2025-08-20 19:13:58,999 - ai_mentor_hub.api - INFO - API logging initialized
